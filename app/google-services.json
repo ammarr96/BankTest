@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "113994270190",
+    "project_id": "banktest-87b3c",
+    "storage_bucket": "banktest-87b3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:113994270190:android:8ff5bbacb775f99de9baff",
+        "android_client_info": {
+          "package_name": "com.amar.banktest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "113994270190-8ess8ea3hilf5omsie5l8731p6l224fp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.amar.banktest",
+            "certificate_hash": "ec653f6f82809dcff3820206ff102c46ada7360d"
+          }
+        },
+        {
+          "client_id": "113994270190-t49b18h4ou9ucelm53pbofun03cmmb29.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGk-TrZGnRzxyYADQQwwn_07gBs0E_POE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "113994270190-t49b18h4ou9ucelm53pbofun03cmmb29.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
