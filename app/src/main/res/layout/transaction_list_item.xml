@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    app:cardElevation="0dp"
+    android:layout_marginStart="15dp"
+    android:layout_marginEnd="15dp"
+    android:layout_marginBottom="15dp"
+    android:foreground="?android:selectableItemBackgroundBorderless"
+    app:cardCornerRadius="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="15dp">
+
+        <TextView
+            android:id="@+id/monthTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/TextViewSemiBold"
+            android:text="September"
+            android:textSize="16sp"
+            android:textColor="@color/text_color_primary">
+        </TextView>
+
+        <TextView
+            android:id="@+id/dateTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            style="@style/TextViewSemiBold"
+            android:text="12/12/2026"
+            android:textSize="12sp"
+            android:textColor="@color/text_color_secondary">
+        </TextView>
+
+
+        <LinearLayout
+            android:id="@+id/view1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/monthTV"
+            android:layout_marginTop="15dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                style="@style/TextViewRegular"
+                android:text="Status"
+                android:textSize="14sp"
+                android:textColor="@color/text_color_secondary">
+            </TextView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                style="@style/TextViewRegular"
+                android:text="Company"
+                android:textSize="14sp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/text_color_secondary">
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/view2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/view1"
+            android:layout_toStartOf="@id/view3"
+            android:layout_marginEnd="10dp"
+            android:layout_below="@id/monthTV"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="15dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/statusTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:maxLines="1"
+                android:ellipsize="end"
+                style="@style/TextViewMedium"
+                android:text="Unsuccessfully"
+                android:textSize="14sp"
+                android:textColor="@color/color_red">
+            </TextView>
+
+            <TextView
+                android:id="@+id/companyNameTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:maxLines="1"
+                android:ellipsize="end"
+                style="@style/TextViewMedium"
+                android:text="Company name"
+                android:textSize="14sp"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/text_color_secondary">
+            </TextView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/view3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/monthTV"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextViewRegular"
+                android:layout_alignParentEnd="true"
+                android:text="Amount"
+                android:textSize="14sp"
+                android:textColor="@color/text_color_secondary">
+            </TextView>
+
+            <TextView
+                android:id="@+id/amountTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextViewMedium"
+                android:layout_alignParentEnd="true"
+                android:text="50 USD"
+                android:textSize="14sp"
+                android:layout_marginStart="10dp"
+                android:textColor="@color/primary_color">
+            </TextView>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>

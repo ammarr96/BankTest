@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/cardImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        app:srcCompat="@drawable/ic_card">
+    </androidx.appcompat.widget.AppCompatImageView>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/cardImage"
+        android:layout_alignBottom="@id/cardImage"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/nameTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/TextViewSemiBold"
+            android:text="John Smith"
+            android:textSize="25sp"
+            android:textColor="@color/white">
+        </TextView>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/cardNameTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextViewMedium"
+                android:layout_marginBottom="5dp"
+                android:text="Amazon Platinum"
+                android:textColor="@color/white">
+            </TextView>
+
+            <TextView
+                android:id="@+id/cardNoTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextViewMedium"
+                android:text="4756 XXXX XXXX 9018"
+                android:layout_marginBottom="10dp"
+                android:textColor="@color/white">
+            </TextView>
+
+            <TextView
+                android:id="@+id/balanceTV"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/TextViewBold"
+                android:textSize="20sp"
+                android:text="$3.469.52"
+                android:textColor="@color/white">
+            </TextView>
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+
+</RelativeLayout>

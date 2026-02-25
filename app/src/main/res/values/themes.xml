@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BankTest" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.BankTest" parent="Base.Theme.BankTest" />
+
+
+    <style name="TextViewSemiBold" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/poppinssemibold</item>
+        <item name="android:fontFamily">@font/poppinssemibold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TextViewBold" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/poppinsbold</item>
+        <item name="android:fontFamily">@font/poppinsbold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TextViewMedium" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/poppinsmedium</item>
+        <item name="android:fontFamily">@font/poppinsmedium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TextViewLight" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/poppinslight</item>
+        <item name="android:fontFamily">@font/poppinslight</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="TextViewRegular" parent="Widget.AppCompat.TextView">
+        <item name="fontFamily">@font/poppinsregular</item>
+        <item name="android:fontFamily">@font/poppinsregular</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>
